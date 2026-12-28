@@ -9,6 +9,9 @@ import com.ctre.phoenix6.configs.MotorOutputConfigs;
 import com.ctre.phoenix6.hardware.TalonFX;
 import com.ctre.phoenix6.signals.NeutralModeValue;
 
+/**
+ * A simple mechanism to trest control a motor with a gamepad.
+ */
 public class TestMotor implements Mechanism
 {
     private final TalonFX motor = new TalonFX(2, new CANBus(CANPort.CAN_S0));
