@@ -10,7 +10,7 @@ import com.ctre.phoenix6.hardware.TalonFX;
 import com.ctre.phoenix6.signals.NeutralModeValue;
 
 /**
- * A simple mechanism to test controlling motor with a gamepad.
+ * A simple mechanism to test controlling a motor with a gamepad.
  */
 public class TestMotor implements Mechanism
 {
